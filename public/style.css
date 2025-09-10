@@ -1,0 +1,110 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Body Centering */
+body {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: #444;
+}
+
+/* Main Box */
+.container {
+  position: relative;
+  width: 380px;
+  min-height: 450px;
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3), 0 6px 20px rgba(0,0,0,0.3);
+  overflow: hidden;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+/* Title */
+.title {
+  font-size: 28px;
+  font-weight: 700;
+  color: #df4adf;
+  margin-bottom: 20px;
+}
+
+/* Input fields */
+.input-field {
+  width: 100%;
+  height: 50px;
+  background: #f0f0f0;
+  margin: 12px 0;
+  border: 2px solid #df4adf;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  padding: 0 15px;
+}
+
+.input-field i {
+  margin-right: 10px;
+  color: #666;
+  font-size: 18px;
+}
+
+.input-field input {
+  flex: 1;
+  background: none;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-weight: 500;
+  color: #444;
+}
+
+/* Button */
+.btn {
+  width: 150px;
+  height: 45px;
+  border: none;
+  border-radius: 50px;
+  background: #df4adf;
+  color: #fff;
+  font-weight: 600;
+  margin: 15px 0;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #c03cc0;
+}
+
+/* Bottom text (switch between login/register) */
+.account-text {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #444;
+}
+
+.account-text a {
+  color: #df4adf;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.account-text a:hover {
+  text-decoration: underline;
+}
+
+/* Responsive */
+@media (max-width: 400px) {
+  .container {
+    width: 90%;
+    padding: 30px 20px;
+  }
+}
